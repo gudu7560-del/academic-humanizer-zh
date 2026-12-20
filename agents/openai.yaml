@@ -1,4 +1,4 @@
 interface:
-  display_name: "中文工科论文润色与复核"
-  short_description: "分章节润色中文工科论文，核对数据、公式、引用与结论适用条件"
-  default_prompt: "请用 $academic-humanizer-zh 润色所选中文工科论文段落，保留公式和数据并标明待核实之处。"
+  display_name: "中文工科论文润色与复核 2.0"
+  short_description: "按本人文风润色中文工科论文，核对参数归属、工况、证据与引文差异"
+  default_prompt: "请用 $academic-humanizer-zh 润色所选论文段落，保留参数、公式和工况，并单列需要核实的结论。"
