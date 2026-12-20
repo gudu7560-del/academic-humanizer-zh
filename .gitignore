@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.env*
+*.docx
+*.doc
+*.pdf
+*.txt
+*.zip
+~$*
