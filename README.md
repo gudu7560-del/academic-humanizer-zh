@@ -55,19 +55,3 @@ python scripts/audit.py "../原稿.docx" "../修订稿.docx"
 - [工程与文档核查](references/engineering.md)
 - [方法来源及上游 MIT 许可声明](NOTICE.md)
 
-在技能目录中运行，使用 Python 3.9 或更高版本，无需安装第三方库。支持 UTF-8 文本、Markdown 和 DOCX。建议将论文保存在仓库外。
-
-```sh
-python scripts/audit.py "../原稿.docx"
-python scripts/audit.py "../原稿.docx" "../修订稿.docx"
-```
-
-单稿检查会输出段号和措辞提示。双稿检查还会列出技术标记的增减和顺序变化。两份文件均为 DOCX 时，还会比较正文中的表格、绘图、域、公式和书签 XML。即使对象数量相同，内容或格式变化也可能触发提示。
-
-脚本只读文件，在本地输出 JSON。调换段落可能触发提示，同一数值对应的对象发生变化也可能漏报。请结合上下文复核。工具不计算 AI 生成概率，也不保证检测分数下降。
-
-## 编辑依据
-
-- [中文编辑与自检](references/edit.md)
-- [工程与文档核查](references/engineering.md)
-- [方法来源及上游 MIT 许可声明](NOTICE.md)
